@@ -49,6 +49,8 @@ Autofills job applications across eight portals (Workday, Greenhouse, Lever, Ash
 Version 1.1 adds resume prefill: upload your resume and LinkedIn PDF, the text is extracted locally in the browser, Claude structures it into schema-validated JSON, and any value that doesn't appear in the source text is dropped before you review the suggestions.
  
 Backed by 600+ regression checks across 120+ fixtures built from real application failures, plus 260+ setup and UI tests. Shipped publicly with a privacy policy, narrowed permissions, and versioned releases. Bring your own API key, no account, and your data stays in your browser. Next up for 2.0: multiple resume versions and a local application tracker.
+
+Chrome Web Store Link: https://chromewebstore.google.com/detail/application-autofill/jlfkpppdbifpgamlphmpliinloeebefd
  
 ### [fpgrowth-cuda](https://github.com/nusyislam/fpgrowth-cuda)
 *C++17 · OpenMP · CUDA · Python*
