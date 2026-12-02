@@ -42,7 +42,7 @@ Python and VBA automation for billing reports, replacing manual Excel work.
 ## Projects
  
 ### [Application Autofill](https://github.com/nusyislam/application-autofill)
-*JavaScript · Chrome Extensions (MV3) · Claude API · pdf.js · Published on the Chrome Web Store (unlisted)*
+*JavaScript · Chrome Extensions (MV3) · Claude API · pdf.js · Published on the Chrome Web Store*
  
 Autofills job applications across eight portals (Workday, Greenhouse, Lever, Ashby, Gem, iCIMS, Rippling, and YC) with a shared core and per-portal adapters. Rules answer first, a Haiku classifier routes unknown questions back to rules, and Claude only answers above a confidence threshold. It never submits for you, legal and EEO questions never go to AI, and page text is treated as data to block prompt injection.
  
