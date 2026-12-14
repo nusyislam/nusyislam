@@ -43,12 +43,12 @@ Python and VBA automation for billing reports, replacing manual Excel work.
  
 ### [Application Autofill](https://github.com/nusyislam/application-autofill)
 *JavaScript · Chrome Extensions (MV3) · Claude API · pdf.js · Published on the Chrome Web Store*
- 
-Autofills job applications across eight portals (Workday, Greenhouse, Lever, Ashby, Gem, iCIMS, Rippling, and YC) with a shared core and per-portal adapters. Rules answer first, a Haiku classifier routes unknown questions back to rules, and Claude only answers above a confidence threshold. It never submits for you, legal and EEO questions never go to AI, and page text is treated as data to block prompt injection.
- 
-Version 1.1 adds resume prefill: upload your resume and LinkedIn PDF, the text is extracted locally in the browser, Claude structures it into schema-validated JSON, and any value that doesn't appear in the source text is dropped before you review the suggestions.
- 
-Backed by 600+ regression checks across 120+ fixtures built from real application failures, plus 260+ setup and UI tests. Shipped publicly with a privacy policy, narrowed permissions, and versioned releases, and reached 350+ installs within three weeks with no paid promotion. Bring your own API key, no account, and your data stays in your browser. Next up for 2.0: multiple resume versions and a local application tracker.
+
+Autofills job applications across nine portals (Workday, Greenhouse, Lever, Ashby, Gem, iCIMS, Rippling, YC, and Workable) with a shared core and per-portal adapters. Rules answer first, a Haiku classifier routes unknown questions back to rules, and Claude only answers above a confidence threshold. It never submits for you, legal and EEO questions never go to AI, and page text is treated as data to block prompt injection.
+
+Version 1.1 added resume prefill: upload your resume and LinkedIn PDF, the text is extracted locally in the browser, Claude structures it into schema-validated JSON, and any value that doesn't appear in the source text is dropped before you review the suggestions. Version 1.2 added Workable and learning on every portal: answers you give are saved for the company that asked, held for your review, and reused on that company's next application.
+
+Backed by 980+ regression checks across 160+ fixtures built from real application failures, plus 310+ setup and UI tests. Shipped publicly with a privacy policy, narrowed permissions, and 7 versioned releases, and reached 700+ installs with no paid promotion. Bring your own API key, no account, and your data stays in your browser. Next up for 2.0: multiple resume versions and a local application tracker.
 
 Chrome Web Store Link: https://chromewebstore.google.com/detail/application-autofill/jlfkpppdbifpgamlphmpliinloeebefd
  
