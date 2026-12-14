@@ -11,7 +11,7 @@ The part of AI engineering I like most is where the model meets a real system: d
 ### AI Engineering Fellow (Founding Cohort), DNAi Systems
 *Nov 2026 to present*
 
-Shipping to production on Asha, a free medical AI for patients that grounds every answer in peer-reviewed evidence, shows its sources, and says "I don't know" when the evidence is thin. 9 pull requests merged in my first month, built with Cursor under my direction.
+Shipping to production on Asha, a patient-facing medical AI that shows its sources. 9 pull requests merged in my first month, built with Cursor under my direction.
 
 - **Banglish support:** made Asha answer Banglish speakers in their own words, with patient-style symptom terms in replies and intake cards, cards that stay in the user's script, and a stream rewriter that handles phrases split across chunks.
 - **Chat redesign:** shipped the signed-in chat experience, including Edit, which branches a question into a new chat by copying earlier turns server-side after an ownership check.
