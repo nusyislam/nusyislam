@@ -11,11 +11,11 @@ The part of AI engineering I like most is where the model meets a real system: d
 ### AI Engineering Fellow (Founding Cohort), DNAi Systems
 *Nov 2026 to present*
 
-Shipping to production on Asha, a patient-facing medical AI that shows its sources. 9 pull requests merged in my first month, built with Cursor under my direction.
+Shipping to production on Asha, a patient-facing medical AI that shows its sources. 13 pull requests merged so far, built with AI coding agents in Cursor under my direction.
 
-- **Banglish support:** made Asha answer Banglish speakers in their own words, with patient-style symptom terms in replies and intake cards, cards that stay in the user's script, and a stream rewriter that handles phrases split across chunks.
-- **Chat redesign:** shipped the signed-in chat experience, including Edit, which branches a question into a new chat by copying earlier turns server-side after an ownership check.
-- **Reliability fixes:** made the native app recover answers left mid-stream, and fixed paywall rendering and quota bugs.
+- **Banglish support:** made Asha answer Banglish speakers in their own words, with patient-style symptom terms in replies and intake cards, cards and buttons that stay in the user's language and script, and a stream rewriter that handles phrases split across chunks.
+- **Chat redesign:** shipped the signed-in chat experience and a quieter signed-in home, including Edit, which branches a question into a new chat by copying earlier turns server-side after an ownership check.
+- **Reliability fixes:** gave streamed answers per-stage stall budgets so long searches stop cutting off healthy answers, made the native app recover answers left mid-stream, and fixed paywall rendering and quota bugs.
 
 *Python, React, FastAPI, PostgreSQL, Redis*
 
