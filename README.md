@@ -15,7 +15,7 @@ Shipping to production on Asha, a patient-facing medical AI that shows its sourc
 
 - **Banglish support:** made Asha answer Banglish speakers in their own words, with patient-style symptom terms in replies and intake cards, cards and buttons that stay in the user's language and script, and a stream rewriter that handles phrases split across chunks.
 - **Chat redesign:** shipped the signed-in chat experience and a quieter signed-in home, including Edit, which branches a question into a new chat by copying earlier turns server-side after an ownership check.
-- **Reliability fixes:** gave streamed answers per-stage stall budgets so long searches stop cutting off healthy answers, made the native app recover answers left mid-stream, and fixed paywall rendering and quota bugs.
+- **Reliability fixes:** gave streamed answers per-stage stall budgets so a long search no longer used up the writing time, made the native app recover answers left mid-stream, and fixed paywall rendering and quota bugs.
 
 *Python, React, FastAPI, PostgreSQL, Redis*
 
