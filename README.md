@@ -62,6 +62,11 @@ Chrome Web Store Link: https://chromewebstore.google.com/detail/application-auto
 *C++17 · OpenMP · CUDA · Python*
  
 FP-Growth frequent itemset mining with serial, OpenMP, and CUDA versions, benchmarked on four UCI datasets on an RTX 4070 desktop and an NVIDIA Jetson Orin Nano. The OpenMP version mines each top-level item's conditional tree in parallel, and the CUDA version is a hybrid that offloads item and conditional-support counting to the GPU while the recursion stays on the CPU. Correctness is checked against a brute-force reference (thousands of randomized runs, including under AddressSanitizer) and exact itemset matches with mlxtend. OpenMP gave 7.1x to 11.8x speedups on the desktop and 5.2x to 6.7x on the Jetson, while the GPU kernel was up to 110x faster for its step but gave no end-to-end gain, since that step is at most 1.8% of a serial run.
+
+### [decision-tree-cuda](https://github.com/nusyislam/decision-tree-cuda)
+*C++17 · CUDA · Python*
+
+Decision tree induction from scratch with three attribute selection measures (information gain, gain ratio with C4.5's average-gain rule, and Gini with subset search), benchmarked on five UCI datasets against naive Bayes, k-NN, and random forest. The CUDA version grows the tree level by level, building integer class histograms on the GPU and scoring them with the same code as the CPU build, so its trees and predictions are byte-identical. Correctness is checked against textbook values, an independently written Python reference (with all six injected bugs caught), and scikit-learn. A performance pass made Covertype training 3.7x to 5.2x faster and cut peak memory 5.1x, and a depth-tuned tree beat a 100-tree random forest on Adult (85.98% vs 85.40%). The GPU build trains 1.8x to 2.1x faster on an RTX 4070 desktop and 2.3x to 2.5x faster on an NVIDIA Jetson Orin Nano, where the slower ARM CPU leaves more for the GPU to save.
  
 ### [AI Gym Tracker](https://github.com/nusyislam/ai-gym-tracker)
 *FastAPI · SQLite · Claude API*
