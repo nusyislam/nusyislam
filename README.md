@@ -57,16 +57,21 @@ Version 1.1 added resume prefill: upload your resume and LinkedIn PDF, the text 
 Backed by 980+ regression checks across 160+ fixtures built from real application failures, plus 310+ setup and UI tests. Shipped publicly with a privacy policy, narrowed permissions, and 7 versioned releases, and reached 700+ installs with no paid promotion. Bring your own API key, no account, and your data stays in your browser. Next up for 2.0: multiple resume versions and a local application tracker.
 
 Chrome Web Store Link: https://chromewebstore.google.com/detail/application-autofill/jlfkpppdbifpgamlphmpliinloeebefd
- 
+
+### [neural-network-cuda](https://github.com/nusyislam/neural-network-cuda)
+*C++17 · CUDA · Python*
+
+A feedforward neural network written from scratch, trained with backpropagation, and benchmarked on five UCI datasets against a decision tree, random forest, and scikit-learn's MLP. All math goes through one interface with a CPU and a CUDA implementation, so the training code is identical in both builds, and an exact mode makes the GPU's weights byte-identical to the CPU's, using explicit FMA placement and ports of glibc's expf and tanhf verified on all 2^32 float inputs. Correctness is checked against the textbook's worked backpropagation example, a gradient check on 60 random networks (max relative error 1.3e-8), and an independent NumPy implementation. The tuned network reaches 95.07% in 5-fold cross-validation on full Covertype (581k rows), above a decision tree (94.36%) and just below a 100-tree random forest (95.53%). The GPU's advantage depends on batch size and layer width: it is slower at batch 8 and up to 24.6x faster at batch 2048 with 1,024 units on an RTX 4070 desktop, and up to 16.6x on an NVIDIA Jetson Orin Nano Super.
+
+ ### [decision-tree-cuda](https://github.com/nusyislam/decision-tree-cuda)
+*C++17 · CUDA · Python*
+
+Decision tree induction from scratch with three attribute selection measures (information gain, gain ratio with C4.5's average-gain rule, and Gini with subset search), benchmarked on five UCI datasets against naive Bayes, k-NN, and random forest. The CUDA version grows the tree level by level, building integer class histograms on the GPU and scoring them with the same code as the CPU build, so its trees and predictions are byte-identical. Correctness is checked against textbook values, an independently written Python reference (with all six injected bugs caught), and scikit-learn. A performance pass made Covertype training 3.7x to 5.2x faster and cut peak memory 5.1x, and a depth-tuned tree beat a 100-tree random forest on Adult (85.98% vs 85.40%). The GPU build trains 1.8x to 2.1x faster on an RTX 4070 desktop and 2.3x to 2.5x faster on an NVIDIA Jetson Orin Nano, where the slower ARM CPU leaves more for the GPU to save.
+
 ### [fpgrowth-cuda](https://github.com/nusyislam/fpgrowth-cuda)
 *C++17 · OpenMP · CUDA · Python*
  
 FP-Growth frequent itemset mining with serial, OpenMP, and CUDA versions, benchmarked on four UCI datasets on an RTX 4070 desktop and an NVIDIA Jetson Orin Nano. The OpenMP version mines each top-level item's conditional tree in parallel, and the CUDA version is a hybrid that offloads item and conditional-support counting to the GPU while the recursion stays on the CPU. Correctness is checked against a brute-force reference (thousands of randomized runs, including under AddressSanitizer) and exact itemset matches with mlxtend. OpenMP gave 7.1x to 11.8x speedups on the desktop and 5.2x to 6.7x on the Jetson, while the GPU kernel was up to 110x faster for its step but gave no end-to-end gain, since that step is at most 1.8% of a serial run.
-
-### [decision-tree-cuda](https://github.com/nusyislam/decision-tree-cuda)
-*C++17 · CUDA · Python*
-
-Decision tree induction from scratch with three attribute selection measures (information gain, gain ratio with C4.5's average-gain rule, and Gini with subset search), benchmarked on five UCI datasets against naive Bayes, k-NN, and random forest. The CUDA version grows the tree level by level, building integer class histograms on the GPU and scoring them with the same code as the CPU build, so its trees and predictions are byte-identical. Correctness is checked against textbook values, an independently written Python reference (with all six injected bugs caught), and scikit-learn. A performance pass made Covertype training 3.7x to 5.2x faster and cut peak memory 5.1x, and a depth-tuned tree beat a 100-tree random forest on Adult (85.98% vs 85.40%). The GPU build trains 1.8x to 2.1x faster on an RTX 4070 desktop and 2.3x to 2.5x faster on an NVIDIA Jetson Orin Nano, where the slower ARM CPU leaves more for the GPU to save.
  
 ### [AI Gym Tracker](https://github.com/nusyislam/ai-gym-tracker)
 *FastAPI · SQLite · Claude API*
